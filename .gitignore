@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Model weights (too large for git)
+gemma4-2b-liberated/
+liberated_v2/
+*.safetensors
+*.pt
+*.bin
+
+# Logs
+*.log
+pipeline_output.log
+pipeline_v2.log
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
